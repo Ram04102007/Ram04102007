@@ -23,26 +23,6 @@ My focus sits at the intersection of **multi-cluster orchestration**, **runtime 
 
 ---
 
-## 🌟 Primary Goal — KubeStellar
-
-> KubeStellar is solving the hardest problem in cloud-native: **multi-cluster orchestration** at the edge and hybrid cloud level.
->
-> I've been studying the codebase, understand the **binding policy model** and **control loop**, and I'm ready to contribute meaningfully from day one.
->
-> 🎯 Goal: Contribute to workload placement, status summarization, and the KubeStellar core control loop.
-
----
-
-## 🎯 LFX Mentorship 2026
-
-| Priority | Project | Focus Area |
-| :---: | --- | --- |
-| 🥇 **Primary** | [KubeStellar](https://github.com/kubestellar/kubestellar) | Multi-cluster control plane, workload placement, edge orchestration |
-| 🥈 Secondary | [Karmada](https://github.com/karmada-io/karmada) | Multi-cluster policy, scheduling, failover & federation |
-| 🥉 Third | [PipeCD](https://github.com/pipe-cd/pipecd) | GitOps CD, Kubernetes deployment pipelines & automation |
-
----
-
 ## 🌐 CNCF Contributions
 
 | Project | Domain | What I Work On |
